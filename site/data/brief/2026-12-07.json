@@ -1,0 +1,244 @@
+{
+ "date": "2026-12-07",
+ "from": "2026-12-01",
+ "generatedAt": "2026-12-06T23:38:00.186Z",
+ "typical": {
+  "E": 4000,
+  "G": 20000
+ },
+ "counts": {
+  "tracked": 20011,
+  "retailers": 42,
+  "changed": 104,
+  "rises": 1,
+  "cuts": 0,
+  "other": 52,
+  "unpriced": 0,
+  "business": 51,
+  "unconfirmed": 0,
+  "new": 215,
+  "gone": 686
+ },
+ "rises": [
+  {
+   "retailer": "CovaU",
+   "plan": "Freedom Residential Gas",
+   "fuel": "G",
+   "versions": 1,
+   "networks": [
+    "Jemena Coastal Network",
+    "Jemena Country Network",
+    "Jemena - Capital Region"
+   ],
+   "states": [
+    "NSW"
+   ],
+   "lo": 4,
+   "hi": 4,
+   "nowLo": 962,
+   "nowHi": 962,
+   "ids": [
+    "COV1045434MRG3@EME"
+   ],
+   "delta": 4
+  }
+ ],
+ "cuts": [],
+ "retailers": [
+  {
+   "retailer": "Sumo",
+   "rises": 0,
+   "cuts": 0,
+   "other": 52,
+   "avg": null
+  },
+  {
+   "retailer": "CovaU",
+   "rises": 1,
+   "cuts": 0,
+   "other": 0,
+   "avg": 4
+  }
+ ],
+ "fit": {
+  "up": 0,
+  "down": 0
+ },
+ "cheapest": [
+  {
+   "board": "E-NSW",
+   "fuel": "E",
+   "state": "NSW",
+   "network": "Ausgrid",
+   "retailer": "Momentum Energy",
+   "plan": "Home Hustle",
+   "cost": 1377,
+   "median": 1752,
+   "prev": {
+    "retailer": "Momentum Energy",
+    "plan": "Home Comfort Electricity",
+    "cost": 1377
+   }
+  },
+  {
+   "board": "E-VIC",
+   "fuel": "E",
+   "state": "VIC",
+   "network": "AusNet Services (electricity)",
+   "retailer": "GloBird Energy",
+   "plan": "GloBird WHOLESAVE Residential (Flexible Rate With Controlled Load) - AusNet Services (electricity)",
+   "cost": 1021,
+   "median": 1599,
+   "prev": {
+    "retailer": "GloBird Energy",
+    "plan": "GloBird WHOLESAVE Residential (Flexible Rate) - AusNet Services (electricity)",
+    "cost": 1021
+   }
+  },
+  {
+   "board": "E-QLD",
+   "fuel": "E",
+   "state": "QLD",
+   "network": "Energex",
+   "retailer": "Momentum Energy",
+   "plan": "Home Hustle",
+   "cost": 1347,
+   "median": 1711,
+   "prev": {
+    "retailer": "Momentum Energy",
+    "plan": "Warm Welcome",
+    "cost": 1347
+   }
+  },
+  {
+   "board": "E-SA",
+   "fuel": "E",
+   "state": "SA",
+   "network": "SA Power Networks",
+   "retailer": "Globird Energy",
+   "plan": "WHOLESAVE Resi (Single Rate CTL) estimate-SAPN",
+   "cost": 1758,
+   "median": 2281,
+   "prev": {
+    "retailer": "Globird Energy",
+    "plan": "WHOLESAVE Resi (Single Rate CTL) estimate-SAPN",
+    "cost": 1758
+   }
+  },
+  {
+   "board": "E-ACT",
+   "fuel": "E",
+   "state": "ACT",
+   "network": "Evoenergy",
+   "retailer": "ActewAGL",
+   "plan": "Smart Saver plan time-of-use",
+   "cost": 1462,
+   "median": 1908,
+   "prev": {
+    "retailer": "ActewAGL",
+    "plan": "Smart Saver plan time-of-use",
+    "cost": 1462
+   }
+  },
+  {
+   "board": "E-TAS",
+   "fuel": "E",
+   "state": "TAS",
+   "network": "TasNetworks",
+   "retailer": "Solstice Energy",
+   "plan": "Select Residential Time of Use + Off Peak Night",
+   "cost": 1546,
+   "median": 1695.5,
+   "prev": {
+    "retailer": "Solstice Energy",
+    "plan": "Select Residential Time of Use + Off Peak Night",
+    "cost": 1546
+   }
+  },
+  {
+   "board": "G-NSW",
+   "fuel": "G",
+   "state": "NSW",
+   "network": "Jemena Coastal Network",
+   "retailer": "Sumo",
+   "plan": "Sumo Winter Saver",
+   "cost": 839,
+   "median": 1167,
+   "prev": {
+    "retailer": "Sumo",
+    "plan": "Sumo Winter Saver",
+    "cost": 839
+   }
+  },
+  {
+   "board": "G-VIC",
+   "fuel": "G",
+   "state": "VIC",
+   "network": "Australian Gas Networks",
+   "retailer": "GloBird Energy",
+   "plan": "GloBird FULLHOUSE Residential(Murray)-Australian Gas Networks",
+   "cost": 729,
+   "median": 1110,
+   "prev": {
+    "retailer": "GloBird Energy",
+    "plan": "GloBird FULLHOUSE Residential(Murray)-Australian Gas Networks",
+    "cost": 729
+   }
+  },
+  {
+   "board": "G-QLD",
+   "fuel": "G",
+   "state": "QLD",
+   "network": "AGN - Brisbane and Riverview",
+   "retailer": "CovaU",
+   "plan": "Freedom Residential Gas AGN",
+   "cost": 1251,
+   "median": 1312,
+   "prev": {
+    "retailer": "CovaU",
+    "plan": "Freedom Residential Gas AGN",
+    "cost": 1251
+   }
+  },
+  {
+   "board": "G-SA",
+   "fuel": "G",
+   "state": "SA",
+   "network": "AGN Metro/Barossa/Peterborough",
+   "retailer": "Alinta Energy",
+   "plan": "HomeDeal Flow - Gas",
+   "cost": 1226,
+   "median": 1630,
+   "prev": {
+    "retailer": "Alinta Energy",
+    "plan": "HomeDeal Flow - Gas",
+    "cost": 1226
+   }
+  },
+  {
+   "board": "G-ACT",
+   "fuel": "G",
+   "state": "ACT",
+   "network": "Evoenergy ACT",
+   "retailer": "Origin Energy",
+   "plan": "Origin Go Variable Ongoing",
+   "cost": 1002,
+   "median": 1236.5,
+   "prev": {
+    "retailer": "Origin Energy",
+    "plan": "Origin Go Variable Ongoing - New & Move Customers only",
+    "cost": 1002
+   }
+  }
+ ],
+ "quality": {
+  "critical": 0,
+  "major": 0,
+  "prev": {
+   "critical": 0,
+   "major": 0
+  }
+ },
+ "title": "Energy prices this week: 1 plan up, 0 down",
+ "lead": "In the seven days to 7 December 2026, retailers changed prices on 104 plans: 1 home plan now costs a typical household more, 52 home plans changed in ways that don't affect a typical bill, such as fees or feed-in tariffs and 51 business plans changed. Retailers launched 215 new plans and withdrew 686 plans. The biggest rise was on CovaU's Freedom Residential Gas (gas): up to $4 a year for a typical home."
+}
