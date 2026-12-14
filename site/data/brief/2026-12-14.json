@@ -1,0 +1,365 @@
+{
+ "date": "2026-12-14",
+ "from": "2026-12-08",
+ "generatedAt": "2026-12-14T07:14:48.208Z",
+ "typical": {
+  "E": 4000,
+  "G": 20000
+ },
+ "counts": {
+  "tracked": 19841,
+  "retailers": 42,
+  "changed": 110,
+  "rises": 12,
+  "cuts": 24,
+  "other": 42,
+  "unpriced": 0,
+  "business": 32,
+  "unconfirmed": 0,
+  "new": 306,
+  "gone": 478
+ },
+ "rises": [
+  {
+   "retailer": "AGL",
+   "plan": "Residential Netflix Plan",
+   "fuel": "E",
+   "versions": 12,
+   "networks": [
+    "Essential Energy Far West",
+    "Essential Energy Standard",
+    "Essential Energy"
+   ],
+   "states": [
+    "NSW"
+   ],
+   "lo": 46,
+   "hi": 56,
+   "nowLo": 2042,
+   "nowHi": 2267,
+   "ids": [
+    "AGL1056017MRE4@EME",
+    "AGL1056021MRE4@EME",
+    "AGL1056023MRE4@EME",
+    "AGL1056026MRE4@EME",
+    "AGL1067235MRE3@EME",
+    "AGL1067237MRE3@EME",
+    "AGL1055950MRE4@EME",
+    "AGL1055951MRE4@EME",
+    "AGL1055955MRE4@EME",
+    "AGL1055960MRE4@EME",
+    "AGL1189633MRE2@EME",
+    "AGL1189635MRE2@EME"
+   ],
+   "delta": 56
+  }
+ ],
+ "cuts": [
+  {
+   "retailer": "Sumo",
+   "plan": "Sumo Standing Offer",
+   "fuel": "E",
+   "versions": 4,
+   "networks": [
+    "Ausgrid"
+   ],
+   "states": [
+    "NSW"
+   ],
+   "lo": -107,
+   "hi": -107,
+   "nowLo": 1981,
+   "nowHi": 1981,
+   "ids": [
+    "SUM1122154SRE4@EME",
+    "SUM1122164SRE4@EME",
+    "SUM1122170SRE4@EME",
+    "SUM1122185SRE4@EME"
+   ],
+   "delta": -107
+  },
+  {
+   "retailer": "AGL",
+   "plan": "Residential Smart Saver",
+   "fuel": "E",
+   "versions": 4,
+   "networks": [
+    "Ausgrid"
+   ],
+   "states": [
+    "NSW"
+   ],
+   "lo": -1,
+   "hi": -1,
+   "nowLo": 1752,
+   "nowHi": 1752,
+   "ids": [
+    "AGL1067171MRE3@EME",
+    "AGL1067172MRE3@EME",
+    "AGL1189572MRE2@EME",
+    "AGL1189603MRE2@EME"
+   ],
+   "delta": -1
+  },
+  {
+   "retailer": "AGL",
+   "plan": "Residential Smart Saver - BP Fuel",
+   "fuel": "E",
+   "versions": 2,
+   "networks": [
+    "Ausgrid"
+   ],
+   "states": [
+    "NSW"
+   ],
+   "lo": -1,
+   "hi": -1,
+   "nowLo": 1752,
+   "nowHi": 1752,
+   "ids": [
+    "AGL1067165MRE3@EME",
+    "AGL1189607MRE2@EME"
+   ],
+   "delta": -1
+  },
+  {
+   "retailer": "AGL",
+   "plan": "Residential Smart Saver - BP Fuel New To AGL",
+   "fuel": "E",
+   "versions": 2,
+   "networks": [
+    "Ausgrid"
+   ],
+   "states": [
+    "NSW"
+   ],
+   "lo": -1,
+   "hi": -1,
+   "nowLo": 1752,
+   "nowHi": 1752,
+   "ids": [
+    "AGL1067131MRE4@EME",
+    "AGL1189560MRE3@EME"
+   ],
+   "delta": -1
+  },
+  {
+   "retailer": "AGL",
+   "plan": "Residential Smart Saver - Velocity",
+   "fuel": "E",
+   "versions": 2,
+   "networks": [
+    "Ausgrid"
+   ],
+   "states": [
+    "NSW"
+   ],
+   "lo": -1,
+   "hi": -1,
+   "nowLo": 1752,
+   "nowHi": 1752,
+   "ids": [
+    "AGL1189544MRE2@EME",
+    "AGL1189592MRE2@EME"
+   ],
+   "delta": -1
+  }
+ ],
+ "retailers": [
+  {
+   "retailer": "AGL",
+   "rises": 12,
+   "cuts": 20,
+   "other": 42,
+   "avg": 19
+  },
+  {
+   "retailer": "Sumo",
+   "rises": 0,
+   "cuts": 4,
+   "other": 0,
+   "avg": -107
+  }
+ ],
+ "fit": {
+  "up": 0,
+  "down": 0
+ },
+ "cheapest": [
+  {
+   "board": "E-NSW",
+   "fuel": "E",
+   "state": "NSW",
+   "network": "Ausgrid",
+   "retailer": "Momentum Energy",
+   "plan": "Home Hustle",
+   "cost": 1377,
+   "median": 1752,
+   "prev": {
+    "retailer": "Momentum Energy",
+    "plan": "Home Hustle",
+    "cost": 1377
+   }
+  },
+  {
+   "board": "E-VIC",
+   "fuel": "E",
+   "state": "VIC",
+   "network": "AusNet Services (electricity)",
+   "retailer": "GloBird Energy",
+   "plan": "GloBird WHOLESAVE Residential (Flexible Rate With Controlled Load) - AusNet Services (electricity)",
+   "cost": 1021,
+   "median": 1608,
+   "prev": {
+    "retailer": "GloBird Energy",
+    "plan": "GloBird WHOLESAVE Residential (Flexible Rate With Controlled Load) - AusNet Services (electricity)",
+    "cost": 1021
+   }
+  },
+  {
+   "board": "E-QLD",
+   "fuel": "E",
+   "state": "QLD",
+   "network": "Energex",
+   "retailer": "Momentum Energy",
+   "plan": "Home Hustle",
+   "cost": 1347,
+   "median": 1711,
+   "prev": {
+    "retailer": "Momentum Energy",
+    "plan": "Home Hustle",
+    "cost": 1347
+   }
+  },
+  {
+   "board": "E-SA",
+   "fuel": "E",
+   "state": "SA",
+   "network": "SA Power Networks",
+   "retailer": "Globird Energy",
+   "plan": "WHOLESAVE Resi (Single Rate CTL) estimate-SAPN",
+   "cost": 1758,
+   "median": 2281,
+   "prev": {
+    "retailer": "Globird Energy",
+    "plan": "WHOLESAVE Resi (Single Rate CTL) estimate-SAPN",
+    "cost": 1758
+   }
+  },
+  {
+   "board": "E-ACT",
+   "fuel": "E",
+   "state": "ACT",
+   "network": "Evoenergy",
+   "retailer": "Origin Energy",
+   "plan": "Origin Weekday Shift",
+   "cost": 1436,
+   "median": 1870,
+   "prev": {
+    "retailer": "ActewAGL",
+    "plan": "Smart Saver plan time-of-use",
+    "cost": 1462
+   }
+  },
+  {
+   "board": "E-TAS",
+   "fuel": "E",
+   "state": "TAS",
+   "network": "TasNetworks",
+   "retailer": "Solstice Energy",
+   "plan": "Select Residential Time of Use + Off Peak Night",
+   "cost": 1546,
+   "median": 1695.5,
+   "prev": {
+    "retailer": "Solstice Energy",
+    "plan": "Select Residential Time of Use + Off Peak Night",
+    "cost": 1546
+   }
+  },
+  {
+   "board": "G-NSW",
+   "fuel": "G",
+   "state": "NSW",
+   "network": "Jemena Coastal Network",
+   "retailer": "Sumo",
+   "plan": "Sumo Winter Saver",
+   "cost": 839,
+   "median": 1167,
+   "prev": {
+    "retailer": "Sumo",
+    "plan": "Sumo Winter Saver",
+    "cost": 839
+   }
+  },
+  {
+   "board": "G-VIC",
+   "fuel": "G",
+   "state": "VIC",
+   "network": "Australian Gas Networks",
+   "retailer": "GloBird Energy",
+   "plan": "GloBird FULLHOUSE Residential(Murray)-Australian Gas Networks",
+   "cost": 729,
+   "median": 1110,
+   "prev": {
+    "retailer": "GloBird Energy",
+    "plan": "GloBird FULLHOUSE Residential(Murray)-Australian Gas Networks",
+    "cost": 729
+   }
+  },
+  {
+   "board": "G-QLD",
+   "fuel": "G",
+   "state": "QLD",
+   "network": "AGN - Brisbane and Riverview",
+   "retailer": "CovaU",
+   "plan": "Freedom Residential Gas AGN",
+   "cost": 1251,
+   "median": 1312,
+   "prev": {
+    "retailer": "CovaU",
+    "plan": "Freedom Residential Gas AGN",
+    "cost": 1251
+   }
+  },
+  {
+   "board": "G-SA",
+   "fuel": "G",
+   "state": "SA",
+   "network": "AGN Metro/Barossa/Peterborough",
+   "retailer": "Alinta Energy",
+   "plan": "HomeDeal Flow - Gas",
+   "cost": 1226,
+   "median": 1621,
+   "prev": {
+    "retailer": "Alinta Energy",
+    "plan": "HomeDeal Flow - Gas",
+    "cost": 1226
+   }
+  },
+  {
+   "board": "G-ACT",
+   "fuel": "G",
+   "state": "ACT",
+   "network": "Evoenergy ACT",
+   "retailer": "Origin Energy",
+   "plan": "Origin Go Variable Ongoing",
+   "cost": 1002,
+   "median": 1236.5,
+   "prev": {
+    "retailer": "Origin Energy",
+    "plan": "Origin Go Variable Ongoing",
+    "cost": 1002
+   }
+  }
+ ],
+ "quality": {
+  "critical": 0,
+  "major": 0,
+  "prev": {
+   "critical": 0,
+   "major": 0
+  }
+ },
+ "title": "Energy prices this week: 12 plans up, 24 down",
+ "lead": "In the seven days to 14 December 2026, retailers changed prices on 110 plans: 12 home plans now cost a typical household more, 24 cost less, 42 home plans changed in ways that don't affect a typical bill, such as fees or feed-in tariffs and 32 business plans changed. Retailers launched 306 new plans and withdrew 478 plans. The biggest rise was on AGL's Residential Netflix Plan (electricity): up to $56 a year for a typical home. The biggest cut was on Sumo's Sumo Standing Offer (electricity): up to $107 a year less."
+}
