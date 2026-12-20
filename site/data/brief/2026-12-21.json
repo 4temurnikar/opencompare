@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-21",
+ "from": "2026-12-15",
+ "generatedAt": "2026-12-20T20:40:57.506Z",
+ "typical": {
+  "E": 4000,
+  "G": 20000
+ },
+ "counts": {
+  "tracked": 21787,
+  "retailers": 42,
+  "changed": 0,
+  "rises": 0,
+  "cuts": 0,
+  "other": 0,
+  "unpriced": 0,
+  "business": 0,
+  "unconfirmed": 0,
+  "new": 5145,
+  "gone": 3201
+ },
+ "rises": [],
+ "cuts": [],
+ "retailers": [],
+ "fit": {
+  "up": 0,
+  "down": 0
+ },
+ "cheapest": [
+  {
+   "board": "E-NSW",
+   "fuel": "E",
+   "state": "NSW",
+   "network": "Ausgrid",
+   "retailer": "Momentum Energy",
+   "plan": "Home Hustle",
+   "cost": 1377,
+   "median": 1749,
+   "prev": {
+    "retailer": "Momentum Energy",
+    "plan": "Home Hustle",
+    "cost": 1377
+   }
+  },
+  {
+   "board": "E-VIC",
+   "fuel": "E",
+   "state": "VIC",
+   "network": "AusNet Services (electricity)",
+   "retailer": "GloBird Energy",
+   "plan": "GloBird WHOLESAVE Residential (Flexible Rate With Controlled Load) - AusNet Services (electricity)",
+   "cost": 1021,
+   "median": 1608,
+   "prev": {
+    "retailer": "GloBird Energy",
+    "plan": "GloBird WHOLESAVE Residential (Flexible Rate With Controlled Load) - AusNet Services (electricity)",
+    "cost": 1021
+   }
+  },
+  {
+   "board": "E-QLD",
+   "fuel": "E",
+   "state": "QLD",
+   "network": "Energex",
+   "retailer": "Momentum Energy",
+   "plan": "Home Hustle",
+   "cost": 1347,
+   "median": 1711,
+   "prev": {
+    "retailer": "Momentum Energy",
+    "plan": "Home Hustle",
+    "cost": 1347
+   }
+  },
+  {
+   "board": "E-SA",
+   "fuel": "E",
+   "state": "SA",
+   "network": "SA Power Networks",
+   "retailer": "Globird Energy",
+   "plan": "WHOLESAVE Resi (Single Rate CTL) estimate-SAPN",
+   "cost": 1758,
+   "median": 2254.5,
+   "prev": {
+    "retailer": "Globird Energy",
+    "plan": "WHOLESAVE Resi (Single Rate CTL) estimate-SAPN",
+    "cost": 1758
+   }
+  },
+  {
+   "board": "E-ACT",
+   "fuel": "E",
+   "state": "ACT",
+   "network": "Evoenergy",
+   "retailer": "Origin Energy",
+   "plan": "Origin Weekday Shift",
+   "cost": 1436,
+   "median": 1849,
+   "prev": {
+    "retailer": "Origin Energy",
+    "plan": "Origin Weekday Shift",
+    "cost": 1436
+   }
+  },
+  {
+   "board": "E-TAS",
+   "fuel": "E",
+   "state": "TAS",
+   "network": "TasNetworks",
+   "retailer": "Solstice Energy",
+   "plan": "Select Residential Time of Use + Off Peak Night",
+   "cost": 1546,
+   "median": 1695.5,
+   "prev": {
+    "retailer": "Solstice Energy",
+    "plan": "Select Residential Time of Use + Off Peak Night",
+    "cost": 1546
+   }
+  },
+  {
+   "board": "G-NSW",
+   "fuel": "G",
+   "state": "NSW",
+   "network": "Jemena Coastal Network",
+   "retailer": "Sumo",
+   "plan": "Sumo Winter Saver",
+   "cost": 839,
+   "median": 1167,
+   "prev": {
+    "retailer": "Sumo",
+    "plan": "Sumo Winter Saver",
+    "cost": 839
+   }
+  },
+  {
+   "board": "G-VIC",
+   "fuel": "G",
+   "state": "VIC",
+   "network": "Australian Gas Networks",
+   "retailer": "CovaU",
+   "plan": "Super Saver Residential Gas AGN",
+   "cost": 773,
+   "median": 1110,
+   "prev": {
+    "retailer": "GloBird Energy",
+    "plan": "GloBird FULLHOUSE Residential(Murray)-Australian Gas Networks",
+    "cost": 729
+   }
+  },
+  {
+   "board": "G-QLD",
+   "fuel": "G",
+   "state": "QLD",
+   "network": "AGN - Brisbane and Riverview",
+   "retailer": "CovaU",
+   "plan": "Freedom Residential Gas AGN",
+   "cost": 1251,
+   "median": 1312,
+   "prev": {
+    "retailer": "CovaU",
+    "plan": "Freedom Residential Gas AGN",
+    "cost": 1251
+   }
+  },
+  {
+   "board": "G-SA",
+   "fuel": "G",
+   "state": "SA",
+   "network": "AGN Metro/Barossa/Peterborough",
+   "retailer": "Alinta Energy",
+   "plan": "HomeDeal Flow - Gas",
+   "cost": 1226,
+   "median": 1630,
+   "prev": {
+    "retailer": "Alinta Energy",
+    "plan": "HomeDeal Flow - Gas",
+    "cost": 1226
+   }
+  },
+  {
+   "board": "G-ACT",
+   "fuel": "G",
+   "state": "ACT",
+   "network": "Evoenergy ACT",
+   "retailer": "Origin Energy",
+   "plan": "Origin Go Variable Ongoing",
+   "cost": 1002,
+   "median": 1142,
+   "prev": {
+    "retailer": "Origin Energy",
+    "plan": "Origin Go Variable Ongoing",
+    "cost": 1002
+   }
+  }
+ ],
+ "quality": {
+  "critical": 0,
+  "major": 2,
+  "prev": {
+   "critical": 0,
+   "major": 0
+  }
+ },
+ "title": "A quiet week for energy prices",
+ "lead": "In the seven days to 21 December 2026, no retailer changed the prices of a published plan. Retailers launched 5,145 new plans and withdrew 3,201 plans."
+}
