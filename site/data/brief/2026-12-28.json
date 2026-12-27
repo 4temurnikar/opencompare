@@ -1,0 +1,374 @@
+{
+ "date": "2026-12-28",
+ "from": "2026-12-22",
+ "generatedAt": "2026-12-27T21:35:03.289Z",
+ "typical": {
+  "E": 4000,
+  "G": 20000
+ },
+ "counts": {
+  "tracked": 22069,
+  "retailers": 42,
+  "changed": 142,
+  "rises": 0,
+  "cuts": 134,
+  "other": 8,
+  "unpriced": 0,
+  "business": 0,
+  "unconfirmed": 0,
+  "new": 2157,
+  "gone": 1877
+ },
+ "rises": [],
+ "cuts": [
+  {
+   "retailer": "EnergyAustralia",
+   "plan": "Flexi Plan",
+   "fuel": "G",
+   "versions": 6,
+   "networks": [
+    "Evoenergy Queanbeyan",
+    "Jemena Country Network",
+    "Jemena - Capital Region",
+    "AGN Murray Valley (NSW)",
+    "Jemena Coastal Network",
+    "AGN Albury",
+    "AGN North (NSW)"
+   ],
+   "states": [
+    "NSW"
+   ],
+   "lo": -203,
+   "hi": -161,
+   "nowLo": 792,
+   "nowHi": 995,
+   "ids": [
+    "ENE379600MRG29@EME",
+    "ENE379605MRG29@EME",
+    "ENE379611MRG30@EME",
+    "ENE379614MRG29@EME",
+    "ENE379615MRG30@EME",
+    "ENE379634MRG30@EME"
+   ],
+   "delta": -203
+  },
+  {
+   "retailer": "EnergyAustralia",
+   "plan": "Flexi Plan",
+   "fuel": "E",
+   "versions": 28,
+   "networks": [
+    "Essential Energy Standard",
+    "Essential Energy Far West",
+    "Essential Energy",
+    "Endeavour",
+    "Ausgrid",
+    "SA Power Networks",
+    "Energex"
+   ],
+   "states": [
+    "NSW",
+    "SA",
+    "QLD"
+   ],
+   "lo": -192,
+   "hi": -116,
+   "nowLo": 1529,
+   "nowHi": 2057,
+   "ids": [
+    "ENE379599MRE52@EME",
+    "ENE379601MRE53@EME",
+    "ENE379606MRE53@EME",
+    "ENE379607MRE53@EME",
+    "ENE379608MRE52@EME",
+    "ENE379609MRE52@EME",
+    "ENE379610MRE53@EME",
+    "ENE379612MRE52@EME",
+    "ENE379613MRE53@EME",
+    "ENE379617MRE53@EME",
+    "ENE379618MRE53@EME",
+    "ENE379619MRE53@EME",
+    "ENE379622MRE54@EME",
+    "ENE379624MRE53@EME",
+    "ENE379626MRE53@EME",
+    "ENE379631MRE53@EME",
+    "ENE379811MRE27@EME",
+    "ENE379814MRE35@EME",
+    "ENE379819MRE35@EME",
+    "ENE379820MRE35@EME"
+   ],
+   "delta": -192
+  },
+  {
+   "retailer": "EnergyAustralia",
+   "plan": "NSW Seniors Offer",
+   "fuel": "G",
+   "versions": 6,
+   "networks": [
+    "AGN Murray Valley (NSW)",
+    "AGN North (NSW)",
+    "Jemena Coastal Network",
+    "AGN Albury",
+    "Evoenergy Queanbeyan",
+    "Jemena Country Network",
+    "Jemena - Capital Region"
+   ],
+   "states": [
+    "NSW"
+   ],
+   "lo": -187,
+   "hi": -148,
+   "nowLo": 780,
+   "nowHi": 980,
+   "ids": [
+    "ENE831698MRG11@EME",
+    "ENE831699MRG11@EME",
+    "ENE831712MRG11@EME",
+    "ENE831720MRG11@EME",
+    "ENE831727MRG11@EME",
+    "ENE831732MRG11@EME"
+   ],
+   "delta": -187
+  },
+  {
+   "retailer": "EnergyAustralia",
+   "plan": "QLD Seniors Offer",
+   "fuel": "E",
+   "versions": 4,
+   "networks": [
+    "Energex"
+   ],
+   "states": [
+    "QLD"
+   ],
+   "lo": -182,
+   "hi": -182,
+   "nowLo": 1492,
+   "nowHi": 1492,
+   "ids": [
+    "ENE888445MRE15@EME",
+    "ENE888446MRE15@EME",
+    "ENE888447MRE15@EME",
+    "ENE888448MRE15@EME"
+   ],
+   "delta": -182
+  },
+  {
+   "retailer": "EnergyAustralia",
+   "plan": "Flexi Plan - 7 Day TOU",
+   "fuel": "E",
+   "versions": 1,
+   "networks": [
+    "Energex"
+   ],
+   "states": [
+    "QLD"
+   ],
+   "lo": -180,
+   "hi": -180,
+   "nowLo": 1513,
+   "nowHi": 1513,
+   "ids": [
+    "ENE976994MRE13@EME"
+   ],
+   "delta": -180
+  }
+ ],
+ "retailers": [
+  {
+   "retailer": "EnergyAustralia",
+   "rises": 0,
+   "cuts": 134,
+   "other": 0,
+   "avg": -124
+  },
+  {
+   "retailer": "Origin Energy",
+   "rises": 0,
+   "cuts": 0,
+   "other": 8,
+   "avg": null
+  }
+ ],
+ "fit": {
+  "up": 0,
+  "down": 0
+ },
+ "cheapest": [
+  {
+   "board": "E-NSW",
+   "fuel": "E",
+   "state": "NSW",
+   "network": "Ausgrid",
+   "retailer": "Momentum Energy",
+   "plan": "Home Hustle",
+   "cost": 1377,
+   "median": 1739,
+   "prev": {
+    "retailer": "Momentum Energy",
+    "plan": "Home Hustle",
+    "cost": 1377
+   }
+  },
+  {
+   "board": "E-VIC",
+   "fuel": "E",
+   "state": "VIC",
+   "network": "AusNet Services (electricity)",
+   "retailer": "GloBird Energy",
+   "plan": "GloBird WHOLESAVE Residential (Flexible Rate With Controlled Load) - AusNet Services (electricity)",
+   "cost": 1021,
+   "median": 1593,
+   "prev": {
+    "retailer": "GloBird Energy",
+    "plan": "GloBird WHOLESAVE Residential (Flexible Rate With Controlled Load) - AusNet Services (electricity)",
+    "cost": 1021
+   }
+  },
+  {
+   "board": "E-QLD",
+   "fuel": "E",
+   "state": "QLD",
+   "network": "Energex",
+   "retailer": "Momentum Energy",
+   "plan": "Home Hustle",
+   "cost": 1347,
+   "median": 1709,
+   "prev": {
+    "retailer": "Momentum Energy",
+    "plan": "Home Hustle",
+    "cost": 1347
+   }
+  },
+  {
+   "board": "E-SA",
+   "fuel": "E",
+   "state": "SA",
+   "network": "SA Power Networks",
+   "retailer": "Globird Energy",
+   "plan": "WHOLESAVE Resi (Single Rate CTL) estimate-SAPN",
+   "cost": 1758,
+   "median": 2254.5,
+   "prev": {
+    "retailer": "Globird Energy",
+    "plan": "WHOLESAVE Resi (Single Rate CTL) estimate-SAPN",
+    "cost": 1758
+   }
+  },
+  {
+   "board": "E-ACT",
+   "fuel": "E",
+   "state": "ACT",
+   "network": "Evoenergy",
+   "retailer": "Origin Energy",
+   "plan": "Origin Weekday Shift",
+   "cost": 1436,
+   "median": 1849,
+   "prev": {
+    "retailer": "Origin Energy",
+    "plan": "Origin Weekday Shift",
+    "cost": 1436
+   }
+  },
+  {
+   "board": "E-TAS",
+   "fuel": "E",
+   "state": "TAS",
+   "network": "TasNetworks",
+   "retailer": "Solstice Energy",
+   "plan": "Select Residential Time of Use + Off Peak Night",
+   "cost": 1546,
+   "median": 1695.5,
+   "prev": {
+    "retailer": "Solstice Energy",
+    "plan": "Select Residential Time of Use + Off Peak Night",
+    "cost": 1546
+   }
+  },
+  {
+   "board": "G-NSW",
+   "fuel": "G",
+   "state": "NSW",
+   "network": "Jemena Coastal Network",
+   "retailer": "Sumo",
+   "plan": "Sumo Winter Saver",
+   "cost": 839,
+   "median": 1117,
+   "prev": {
+    "retailer": "Sumo",
+    "plan": "Sumo Winter Saver",
+    "cost": 839
+   }
+  },
+  {
+   "board": "G-VIC",
+   "fuel": "G",
+   "state": "VIC",
+   "network": "Australian Gas Networks",
+   "retailer": "CovaU",
+   "plan": "Super Saver Residential Gas AGN",
+   "cost": 773,
+   "median": 1110,
+   "prev": {
+    "retailer": "CovaU",
+    "plan": "Super Saver Residential Gas AGN",
+    "cost": 773
+   }
+  },
+  {
+   "board": "G-QLD",
+   "fuel": "G",
+   "state": "QLD",
+   "network": "AGN - Brisbane and Riverview",
+   "retailer": "CovaU",
+   "plan": "Freedom Residential Gas AGN",
+   "cost": 1251,
+   "median": 1312,
+   "prev": {
+    "retailer": "CovaU",
+    "plan": "Freedom Residential Gas AGN",
+    "cost": 1251
+   }
+  },
+  {
+   "board": "G-SA",
+   "fuel": "G",
+   "state": "SA",
+   "network": "AGN Metro/Barossa/Peterborough",
+   "retailer": "Alinta Energy",
+   "plan": "HomeDeal Flow - Gas",
+   "cost": 1226,
+   "median": 1554,
+   "prev": {
+    "retailer": "Alinta Energy",
+    "plan": "HomeDeal Flow - Gas",
+    "cost": 1226
+   }
+  },
+  {
+   "board": "G-ACT",
+   "fuel": "G",
+   "state": "ACT",
+   "network": "Evoenergy ACT",
+   "retailer": "Origin Energy",
+   "plan": "Origin Go Variable Ongoing",
+   "cost": 1002,
+   "median": 1142,
+   "prev": {
+    "retailer": "Origin Energy",
+    "plan": "Origin Go Variable Ongoing",
+    "cost": 1002
+   }
+  }
+ ],
+ "quality": {
+  "critical": 0,
+  "major": 3,
+  "prev": {
+   "critical": 0,
+   "major": 2
+  }
+ },
+ "title": "Energy prices this week: 0 plans up, 134 down",
+ "lead": "In the seven days to 28 December 2026, retailers changed prices on 142 plans: 134 home plans cost less and 8 home plans changed in ways that don't affect a typical bill, such as fees or feed-in tariffs. Retailers launched 2,157 new plans and withdrew 1,877 plans. The biggest cut was on EnergyAustralia's Flexi Plan (gas): up to $203 a year less."
+}
